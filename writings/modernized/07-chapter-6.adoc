@@ -1,13 +1,13 @@
 == Chapter 6.
 
 [.blurb]
-=== Truth`'s Progress: A Short Relation of its frist Appearance and Publication after the Apostacy.
+=== Truth`'s Progress: A Short Relation of its first Appearance and Publication after the Apostacy.
 
 __Containing--__
 
 [.chapter-synopsis]
 * 1+++.+++ An Epistolary Salutation.
-* 2+++.+++ All Expostulation.
+* 2+++.+++ An Expostulation.
 * 3+++.+++ The Description of the Truth, as it was declared in the beginning, with its Progress, Operation, and Opposition.
 * 4+++.+++ The Rise and Ground of the true Ministry.
 * 5+++.+++ To all who have at any time, or in any place, wrested or misapplied my words or writings, as some have done, to make them suit with their evil intentions; that they may be convinced of their evil, and do so no more.
@@ -84,7 +84,7 @@ and all the earth be watered thereby?
 What were you, or your father`'s house, or any of us,
 when we were as the poor shepherds that kept their flocks by night,
 that then the day-star should appear, and arise in our hearts,
-and not first manifest itself to the doctors and great rabbles of the time,
+and not first manifest itself to the doctors and great rabbis of the time,
 that first from them might flow the light of life;
 but that God`'s free choice in the promised seed might appear,
 to the stilling of every enemy and avenger?
@@ -275,7 +275,7 @@ which was the cause why those, who thus learned of Christ,
 appeared so rough and sharp against hypocrisy in all professions,
 of what form or opinion soever they were,
 from a true certain sight and knowledge they had
-of the slates and conditions of all people,
+of the states and conditions of all people,
 in their several ways and worships; discerning the insides of others,
 by the spirit of truth, which had given them a certain knowledge of themselves.
 From which, as truly learned, and like skilful physicians,
@@ -364,7 +364,7 @@ to examine themselves with the light of Jesus Christ,
 that they may know what spirit they are of; and not to conclude,
 they are all born of that right spirit, because they once were in measure guided by it,
 or because they have it at present convincing them, or striving with them,
-to gain obedience from them in all things unto itself And
+to gain obedience from them in all things unto itself. And
 therefore to father all actions and motions upon it,
 as the author of them; is not only a heinous offence against God,
 but also dangerously hazardous to that soul which so presumes.
@@ -409,7 +409,7 @@ I could even desire that my breast were as a window, that every one might see th
 and within me,
 whether my heart and my soul desires or seeks anything
 else besides the advancement of truth,
-and the liberty of every captive, that in any measure breaths after the living God;
+and the liberty of every captive, that in any measure breathes after the living God;
 for I am sure there is a seed that would serve the Lord,
 did not a hard heart hinder it within, as Pharaoh did without.
 
@@ -511,7 +511,7 @@ to be taken in the due and right administration of justice;
 which method Christ still observed, to meet with forward and malicious prosecutors.
 
 I have longed for an opportunity, a little to express my spirit and soul in this matter.
-I have been a man, like Heman, afflicted from '`my youth up, and few, but the Lord,
+I have been a man, like Heman, afflicted from my youth up, and few, but the Lord,
 have been acquainted with my exercises inwardly;
 though outwardly also I have had my share.
 Indeed, having had much forgiven me, and much love and mercy showed to me,
@@ -711,7 +711,7 @@ Therefore, arise you that sit in the dust; and sing forth the high praises of Go
 and come forth of the pit, and out of the prison-house, and show yourself forth;
 for the day of God`'s mercy is come, even the set time to pity Zion,
 that mourned in the dust, because God had forsaken her.
-You that shake yourself, like a man of war, and rejoices like a giant to run his race,
+You that shake yourself, like a man of war, and rejoice like a giant to run his race,
 notwithstanding the storms and winds, clouds and mist, that may seem to interpose,
 you shall yet sing in the heights of Zion.
 For your sake am I stirred in spirit, that all bonds may be broken,
@@ -801,7 +801,7 @@ through the application of his Holy Spirit, and not through any imagination,
 or traditional credulity, in yourselves.
 
 [.numbered]
-11+++.+++A few words to you, little children, that are ready to be troubled,
+11+++.+++ A few words to you, little children, that are ready to be troubled,
 because of the prosperity of the wicked, and your own trials increasing upon you,
 and it may be such as you never expected to meet with: saying within yourselves.
 Have I forsaken all that is near and dear to me in this world, to embrace the truth?
