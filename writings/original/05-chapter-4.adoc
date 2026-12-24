@@ -88,7 +88,7 @@ where it is recorded, that forty-four judges, or justices,
 were hanged in one year for their injustice, whose crimes may be seen,
 as set down in the said book.
 
-And the Lord Coke, so called, Institutes, part 3, cap, 2. p. 23, saith thus.
+And the Lord Coke, so called, Institutes, part 3, cap. 2. p. 23, saith thus.
 What damnable opinions those were concerning high treason, of Tresilian,
 chief justice of the king`'s bench.
 Sir Robert Belknap, chief justice of the common bench, and others of their fellows;
@@ -420,7 +420,7 @@ Read on; and when the clerk had done reading,
 [.discourse-part]
 _John Crook said:_
 Read the preface to the act; I say again, read the title and preamble to the act;
-for titles to laws are _claves legimi,_ as keys to open the law; for by their titles,
+for titles to laws are _claves legum,_ as keys to open the law; for by their titles,
 laws are understood and known, as men by their faces.
 +++[+++Then the judges would have interrupted me, but I said as followeth:]
 If you will not hear me, nor do me justice,
@@ -612,7 +612,7 @@ so that they are not to be termed gazers upon this account,
 but are legally in that place, to hear trials, and see justice done,
 and might have spoken, if occasion had been, any thing in the prisoner`'s defence,
 tending to clear up the matter in difference, and the court must have heard them or him:
-and this as a stander-by, or amicus curice; so saith Coke.]
+and this as a stander-by, or amicus curiae; so saith Coke.]
 
 [.discourse-part]
 _John Crook:_ The law is built upon right reason, or right reason is the law;
@@ -727,7 +727,7 @@ when I was made free, witness the records in Guildhall, which I may produce,
 and no new matter appearing to you on my part, if there do, let me know it; if not,
 you ought not, by your own judgment, to tender me it the second time;
 for _De non apparentibus,
-et non existantihus eadem ratio est._--+++[+++Interrupted by the shout of the court,
+et non existantibus eadem ratio est._--+++[+++Interrupted by the shout of the court,
 when these last words might have been spoken.]
 
 [.discourse-part]
@@ -983,7 +983,7 @@ _Court:_ No, we will try you presently.
 _Judge:_ Stop their mouths, executioner: +++[+++and this was the cry of many upon the bench,
 they being still in a continued confusion; some crying to the jury,
 "`Give in your verdict, for we will not hear them;`" with other words,
-which could not be heard for the noise, the court being in confusion.
+which could not be heard for the noise, the court being in confusion.]
 
 [.discourse-part]
 _John Crook:_ You might as well have caused us to have been murdered before we came hither,
@@ -1019,7 +1019,7 @@ That the law of England was a merciful law; that the court had said before, They
 if they would, give us liberty till the next sessions, but they would not;
 and the maxim of the law also is, _Summum jus, est summa injuria;_
 therefore I hope your practice will make it good, that it is a merciful law;
-and not to execute _summun jus,_ etc. upon me,
+and not to execute _summum jus,_ etc. upon me,
 and thereby condemn yourselves out of your own mouths.
 
 [.discourse-part]
@@ -1136,7 +1136,7 @@ Because, when time until the next sessions was desired, for these reasons:
 [.numbered]
 3+++.+++ It was to be a precedent; and therefore, for themselves, as well as us,
 there was need of time: judges heretofore being careful in making precedents.
-Unto all which we had this answer returned, Stop their mouths, executioner; and.
+Unto all which we had this answer returned, Stop their mouths, executioner; and
 Take them away: and all this when it was the proper time for us to make our defence.
 
 ====
@@ -1152,7 +1152,7 @@ that were taken and imprisoned upon the same account with some of us,
 are continued still in prison, there being nothing done unto them in order to any trial:
 but as liars have need of good memories,
 so have such judges of careless auditors and spectators,
-that their words and actions may not be taken notice of Besides, at the same sessions,
+that their words and actions may not be taken notice of. Besides, at the same sessions,
 the oath was tendered to some persons, and although they refused,
 yet was liberty granted them till the next sessions;
 which renders such judges guilty either of partiality, or injustice, or both:
@@ -1183,7 +1183,7 @@ inasmuch as it was not read at all to some of us, only we were asked,
 if we would take it; and to others but once, and not quite through neither,
 to our hearing and understanding; and none of us in words denied then to take it.
 He that deserves punishment, is supposed to have done or said some evil:
-Now the law saith, _Malum non hahet efficiendam, sed deficiendam causam;_ in English thus,
+Now the law saith, _Malum non habet efficiendam, sed deficiendam causam;_ in English thus,
 Evil hath not an efficient, but a deficient cause, saith Coke, because,
 some virtue is wanting.
 
@@ -1286,7 +1286,7 @@ and having much contained in it, which indeed I do not well understand.
 _Judge:_ Will you yet swear, or plead to the indictment?
 
 [.discourse-part]
-_Grey:_ I have told you, and that for conscience sake, I dare do nothing rashly.
+_Grey:_ I have told you, and that for conscience`' sake, I dare do nothing rashly.
 
 [.discourse-part]
 _Judge:_ What do you talk to us of conscience?
@@ -1369,7 +1369,7 @@ shall be measured to you again.`"
 _Judge:_ We know that as well as you; +++[+++and then called to swear the jury,
 the court being in a confusion, and the officers and hangman abusing my fellow-prisoners,
 as aforesaid; then I went my way, the chief justice, so called, being in a rage,
-called to me in an abrupt manner, saying.
+called to me in an abrupt manner, saying.]
 "`You shall be tried according to the laws.`"
 
 [.discourse-part]
